@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adityayadav97.github.io/ankit-medical-hall/sitemap.xml
